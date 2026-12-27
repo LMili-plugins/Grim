@@ -1,0 +1,1 @@
+{"dependencies": [], "id": "lmili.grim", "mainClass": "ac.grim.grimac.platform.bukkit.GrimACBukkitLoaderPlugin", "name": "Grim", "publisher": "lmili", "trust": "LOCAL", "type": "plugin", "version": "2.3.75"}
